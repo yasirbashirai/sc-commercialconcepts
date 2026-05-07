@@ -128,20 +128,51 @@
     });
   }
 
-  // ---------- Reveal-on-scroll ----------
+  // ---------- Reveal-on-scroll (smooth) ----------
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
-          entry.target.classList.add('fade-up');
+          entry.target.classList.add('is-visible');
           io.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.15 });
+    }, {
+      threshold: 0.12,
+      rootMargin: '0px 0px -60px 0px'
+    });
 
-    document.querySelectorAll('.service-card, section h2').forEach(function (el) {
+    // Auto-tag common elements as .reveal so we don't have to mark every node manually
+    document.querySelectorAll(
+      '.reveal, section h2:not(.no-reveal), .service-card, .industry-tile, .testimonial, .icon-circle-outline, .icon-circle, .trust-badge'
+    ).forEach(function (el) {
+      if (!el.classList.contains('reveal')) el.classList.add('reveal');
       io.observe(el);
     });
+  } else {
+    // No IntersectionObserver — show everything immediately
+    document.querySelectorAll('.reveal').forEach(function (el) {
+      el.classList.add('is-visible');
+    });
+  }
+
+  // ---------- Subtle hero parallax (desktop only) ----------
+  var heroImg = document.querySelector('.hero-image');
+  if (heroImg && window.matchMedia('(min-width: 1024px)').matches && window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+    var ticking = false;
+    window.addEventListener('scroll', function () {
+      if (!ticking) {
+        window.requestAnimationFrame(function () {
+          var y = window.scrollY;
+          // Move slightly slower than scroll for subtle parallax
+          if (y < 700) {
+            heroImg.style.transform = 'translate3d(0, ' + (y * 0.15) + 'px, 0) scale(1)';
+          }
+          ticking = false;
+        });
+        ticking = true;
+      }
+    }, { passive: true });
   }
 
 })();
