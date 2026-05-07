@@ -1,0 +1,12 @@
+{
+  "name": "sc-commercial-concepts",
+  "version": "1.0.0",
+  "description": "SC Commercial Concepts — Reliable commercial cleaning website",
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p dist && cp -r index.html services.html about.html contact.html quote.html 404.html robots.txt sitemap.xml public src dist/ && echo 'Built static site to dist/'",
+    "start": "python3 -m http.server 8080"
+  },
+  "author": "SC Commercial Concepts",
+  "license": "UNLICENSED"
+}
