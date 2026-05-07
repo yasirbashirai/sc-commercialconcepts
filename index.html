@@ -12,7 +12,6 @@
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://sc-commercialconcepts.com/" />
 
-  <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://sc-commercialconcepts.com/" />
   <meta property="og:title" content="SC Commercial Concepts | Reliable Commercial Cleaning in Westland & Detroit" />
@@ -20,37 +19,28 @@
   <meta property="og:image" content="https://sc-commercialconcepts.com/public/images/logo.png" />
   <meta property="og:site_name" content="SC Commercial Concepts" />
 
-  <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="SC Commercial Concepts | Reliable Commercial Cleaning" />
   <meta name="twitter:description" content="Reliable, structured commercial cleaning serving Westland, Detroit & Metro Michigan since 2010." />
   <meta name="twitter:image" content="https://sc-commercialconcepts.com/public/images/logo.png" />
 
-  <!-- Favicon -->
   <link rel="icon" type="image/png" href="public/images/logo.png" />
   <link rel="apple-touch-icon" href="public/images/logo.png" />
 
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
-          colors: {
-            'sc-green': '#8DAD2A',
-            'sc-green-dark': '#7a961f',
-            'sc-green-light': '#a3c33d',
-            'sc-black': '#1a1a1a',
-            'sc-dark': '#111111',
-          },
+          colors: { 'sc-green':'#8DAD2A','sc-green-dark':'#7a961f','sc-green-light':'#a3c33d','sc-black':'#1a1a1a','sc-dark':'#111111' },
           fontFamily: {
-            'sans': ['Inter', 'sans-serif'],
-            'display': ['Montserrat', 'sans-serif'],
+            'sans': ['Inter','sans-serif'],
+            'display': ['Anton','Oswald','sans-serif'],
+            'oswald': ['Oswald','sans-serif']
           }
         }
       }
@@ -58,7 +48,6 @@
   </script>
   <link rel="stylesheet" href="src/css/styles.css" />
 
-  <!-- JSON-LD: LocalBusiness Schema -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -70,27 +59,16 @@
     "email": "kimt@sc-commercialconcepts.com",
     "priceRange": "$$",
     "description": "Professional commercial cleaning and janitorial services across Westland, Detroit, and Metro Michigan since 2010.",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Westland",
-      "addressRegion": "MI",
-      "addressCountry": "US"
-    },
+    "address": { "@type":"PostalAddress","addressLocality":"Westland","addressRegion":"MI","addressCountry":"US" },
     "areaServed": [
-      {"@type": "City", "name": "Westland"},
-      {"@type": "City", "name": "Detroit"},
-      {"@type": "AdministrativeArea", "name": "Metro Detroit"},
-      {"@type": "AdministrativeArea", "name": "Southeast Michigan"}
+      {"@type":"City","name":"Westland"},
+      {"@type":"City","name":"Detroit"},
+      {"@type":"AdministrativeArea","name":"Metro Detroit"},
+      {"@type":"AdministrativeArea","name":"Southeast Michigan"}
     ],
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      "opens": "08:00",
-      "closes": "18:00"
-    },
+    "openingHoursSpecification": { "@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"18:00" },
     "founder": "Kimberly Tremble",
-    "foundingDate": "2010",
-    "sameAs": []
+    "foundingDate": "2010"
   }
   </script>
 </head>
@@ -100,27 +78,20 @@
   <header class="bg-white shadow-sm sticky top-0 z-50">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20 lg:h-24">
-        <!-- Logo -->
         <a href="index.html" class="flex items-center" aria-label="SC Commercial Concepts Home">
           <img src="public/images/logo.png" alt="SC Commercial Concepts Logo" class="h-12 lg:h-16 w-auto" />
         </a>
-
-        <!-- Desktop Nav -->
         <nav class="hidden lg:flex items-center space-x-10" aria-label="Main navigation">
           <a href="index.html" class="text-sc-green font-bold tracking-wide border-b-2 border-sc-green pb-1">HOME</a>
           <a href="services.html" class="text-sc-black font-semibold tracking-wide hover:text-sc-green transition">SERVICES</a>
           <a href="about.html" class="text-sc-black font-semibold tracking-wide hover:text-sc-green transition">ABOUT</a>
           <a href="contact.html" class="text-sc-black font-semibold tracking-wide hover:text-sc-green transition">CONTACT</a>
-          <a href="quote.html" class="btn-primary px-6 py-3 rounded-md tracking-wide text-sm">REQUEST A QUOTE</a>
+          <a href="quote.html" class="btn-primary px-6 py-3 rounded-md text-sm">REQUEST A QUOTE</a>
         </nav>
-
-        <!-- Mobile Menu Button -->
         <button id="mobile-menu-btn" class="lg:hidden text-sc-black p-2" aria-label="Open menu" aria-expanded="false">
-          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         </button>
       </div>
-
-      <!-- Mobile Nav -->
       <nav id="mobile-menu" class="lg:hidden" aria-label="Mobile navigation">
         <div class="py-4 space-y-3 border-t border-gray-100">
           <a href="index.html" class="block py-2 px-2 text-sc-green font-bold">HOME</a>
@@ -133,35 +104,38 @@
     </div>
   </header>
 
-  <!-- ===================== HERO ===================== -->
-  <section class="relative overflow-hidden bg-white">
-    <div class="grid lg:grid-cols-2 gap-0 items-stretch">
-      <!-- Left: Text -->
-      <div class="px-6 sm:px-10 lg:px-16 py-16 lg:py-24 flex flex-col justify-center order-2 lg:order-1">
-        <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl xl:text-7xl text-sc-black leading-[1.05] fade-up">
+  <!-- ===================== HERO (matching design exactly) ===================== -->
+  <section class="relative bg-white overflow-hidden">
+    <div class="grid lg:grid-cols-12 items-stretch">
+
+      <!-- LEFT: Text -->
+      <div class="lg:col-span-6 xl:col-span-6 px-6 sm:px-10 lg:px-14 xl:px-20 py-14 lg:py-24 flex flex-col justify-center order-2 lg:order-1">
+        <h1 class="hero-headline text-sc-black text-[2.5rem] sm:text-6xl lg:text-7xl xl:text-[5.5rem]">
           TIRED OF<br/>
           INCONSISTENT CLEANING<br/>
-          AND POOR COMMUNICATION?<br/>
-          <span class="text-sc-green green-underline">WE FIX BOTH.</span>
+          AND POOR COMMUNICATION?
         </h1>
-        <p class="mt-10 text-lg lg:text-xl text-gray-700 max-w-xl leading-relaxed fade-up fade-up-delay-1">
+        <h2 class="hero-headline mt-3 text-sc-green text-5xl sm:text-7xl lg:text-8xl xl:text-[6.5rem]">
+          <span class="brush-underline">WE FIX BOTH.</span>
+        </h2>
+        <p class="mt-10 text-base sm:text-lg lg:text-xl text-gray-700 max-w-xl leading-relaxed">
           We provide reliable, structured commercial cleaning so your business stays clean, professional, and worry-free—every time.
         </p>
-        <div class="mt-10 flex flex-col sm:flex-row gap-4 fade-up fade-up-delay-2">
-          <a href="quote.html" class="btn-primary inline-flex items-center justify-center gap-2 px-7 py-4 rounded-md text-base">
+        <div class="mt-10 flex flex-col sm:flex-row gap-4">
+          <a href="quote.html" class="btn-primary inline-flex items-center justify-center gap-2 px-7 py-4 rounded-md text-sm sm:text-base">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
             SCHEDULE A WALKTHROUGH
           </a>
-          <a href="quote.html" class="btn-dark inline-flex items-center justify-center gap-2 px-7 py-4 rounded-md text-base">
+          <a href="quote.html" class="btn-dark inline-flex items-center justify-center gap-2 px-7 py-4 rounded-md text-sm sm:text-base">
             REQUEST A QUOTE
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
           </a>
         </div>
       </div>
 
-      <!-- Right: Image -->
-      <div class="relative order-1 lg:order-2 min-h-[300px] lg:min-h-[600px]">
-        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1400&q=80" alt="Modern professional commercial office space cleaned by SC Commercial Concepts" class="absolute inset-0 w-full h-full object-cover" loading="eager" />
+      <!-- RIGHT: Image -->
+      <div class="lg:col-span-6 xl:col-span-6 relative order-1 lg:order-2 min-h-[280px] sm:min-h-[400px] lg:min-h-[700px]">
+        <img src="public/images/hero.png" alt="Modern commercial office space with city skyline view, professionally cleaned" class="absolute inset-0 w-full h-full object-cover" loading="eager" fetchpriority="high" />
       </div>
     </div>
   </section>
@@ -169,11 +143,11 @@
   <!-- ===================== WHY CHOOSE US ===================== -->
   <section class="section-py bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center mb-16">
-        <p class="text-sc-green font-bold text-sm tracking-[0.2em] uppercase mb-4">
+      <div class="text-center mb-14 lg:mb-16">
+        <p class="eyebrow mb-4">
           <span class="accent-line"></span>WHY BUSINESSES CHOOSE<span class="accent-line"></span>
         </p>
-        <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-sc-black">
+        <h2 class="display-lg text-sc-black text-4xl sm:text-5xl lg:text-6xl">
           SC COMMERCIAL CONCEPTS
         </h2>
         <p class="mt-6 text-lg text-gray-600 max-w-2xl mx-auto">
@@ -182,46 +156,31 @@
       </div>
 
       <div class="grid md:grid-cols-3 gap-10 lg:gap-12">
-        <!-- Consistency -->
         <div class="text-center px-4">
           <div class="icon-circle-outline">
-            <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-            </svg>
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
           </div>
-          <h3 class="font-display font-extrabold text-xl text-sc-green mb-2 tracking-wide">CONSISTENCY</h3>
+          <h3 class="display-lg text-2xl text-sc-green mb-2 tracking-wider">CONSISTENCY</h3>
           <div class="w-12 h-0.5 bg-sc-green mx-auto mb-5"></div>
-          <p class="text-gray-700 leading-relaxed">
-            Reliable teams.<br/>No missed cleanings.<br/>You can count on the job getting done right—every time.
-          </p>
+          <p class="text-gray-700 leading-relaxed">Reliable teams.<br/>No missed cleanings.<br/>You can count on the job getting done right—every time.</p>
         </div>
 
-        <!-- Accountability -->
         <div class="text-center px-4 md:border-l md:border-r md:border-gray-200">
           <div class="icon-circle-outline">
-            <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
-            </svg>
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
           </div>
-          <h3 class="font-display font-extrabold text-xl text-sc-green mb-2 tracking-wide">ACCOUNTABILITY</h3>
+          <h3 class="display-lg text-2xl text-sc-green mb-2 tracking-wider">ACCOUNTABILITY</h3>
           <div class="w-12 h-0.5 bg-sc-green mx-auto mb-5"></div>
-          <p class="text-gray-700 leading-relaxed">
-            We use structured checklists and routine inspections to ensure standards are always met.
-          </p>
+          <p class="text-gray-700 leading-relaxed">We use structured checklists and routine inspections to ensure standards are always met.</p>
         </div>
 
-        <!-- Flexibility -->
         <div class="text-center px-4">
           <div class="icon-circle-outline">
-            <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
-            </svg>
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
           </div>
-          <h3 class="font-display font-extrabold text-xl text-sc-green mb-2 tracking-wide">FLEXIBILITY</h3>
+          <h3 class="display-lg text-2xl text-sc-green mb-2 tracking-wider">FLEXIBILITY</h3>
           <div class="w-12 h-0.5 bg-sc-green mx-auto mb-5"></div>
-          <p class="text-gray-700 leading-relaxed">
-            We work around your schedule and business operations without disruption.
-          </p>
+          <p class="text-gray-700 leading-relaxed">We work around your schedule and business operations without disruption.</p>
         </div>
       </div>
     </div>
@@ -231,26 +190,20 @@
   <section class="bg-sc-black text-white relative overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
       <div class="grid lg:grid-cols-2 gap-12 items-center">
-        <!-- Image -->
         <div class="rounded-lg overflow-hidden shadow-2xl">
-          <img src="https://images.unsplash.com/photo-1604328698692-f76ea9498e76?auto=format&fit=crop&w=1200&q=80" alt="Professional reception lobby cleaned by SC Commercial Concepts" class="w-full h-full object-cover" loading="lazy" />
+          <img src="public/images/about.png" alt="Bright modern reception lobby with marble desk professionally maintained by SC Commercial Concepts" class="w-full h-full object-cover" loading="lazy" />
         </div>
-
-        <!-- Text -->
         <div>
-          <p class="text-sc-green font-bold text-sm tracking-[0.2em] uppercase mb-4">
+          <p class="eyebrow mb-4">
             <span class="accent-line"></span>SERVING BUSINESSES<span class="accent-line"></span>
           </p>
-          <h2 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl mb-8">
-            SINCE 2010
-          </h2>
+          <h2 class="display-xl text-5xl sm:text-6xl lg:text-7xl mb-8">SINCE 2010</h2>
           <p class="text-gray-300 text-lg leading-relaxed mb-6">
             SC Commercial Concepts has been providing professional commercial cleaning services across Westland, Detroit, and surrounding areas for over a decade. We started out with our office in Westland, MI and have recently added our Downtown Detroit location off of East Jefferson.
           </p>
           <p class="text-gray-300 text-lg leading-relaxed mb-10">
             We specialize exclusively in commercial environments, ensuring your space always reflects the professionalism of your business.
           </p>
-
           <div class="flex flex-wrap gap-3">
             <span class="trust-badge">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="9" y1="9" x2="9" y2="21"/><line x1="15" y1="9" x2="15" y2="21"/><line x1="3" y1="15" x2="21" y2="15"/></svg>
@@ -270,8 +223,75 @@
     </div>
   </section>
 
+  <!-- ===================== INDUSTRIES WE SERVE (NEW SECTION 1) ===================== -->
+  <section class="section-py bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <p class="eyebrow mb-4">
+          <span class="accent-line"></span>INDUSTRIES WE SERVE<span class="accent-line"></span>
+        </p>
+        <h2 class="display-lg text-sc-black text-4xl sm:text-5xl lg:text-6xl">
+          BUILT FOR <span class="text-sc-green brush-underline">YOUR INDUSTRY</span>
+        </h2>
+        <p class="mt-6 text-lg text-gray-600 max-w-2xl mx-auto">
+          We work with a wide range of commercial businesses across Metro Detroit. Whatever your space, we have a cleaning plan for it.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="industry-tile p-7">
+          <div class="icon-wrap mb-5">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+          </div>
+          <h3 class="font-oswald uppercase text-xl font-bold text-sc-black mb-2">Corporate Offices</h3>
+          <p class="text-gray-600 leading-relaxed">Workstations, conference rooms, lobbies — kept presentation-ready every day.</p>
+        </div>
+
+        <div class="industry-tile p-7">
+          <div class="icon-wrap mb-5">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3 class="font-oswald uppercase text-xl font-bold text-sc-black mb-2">Medical & Healthcare</h3>
+          <p class="text-gray-600 leading-relaxed">Hospital-grade sanitization for clinics, dental offices, and medical facilities.</p>
+        </div>
+
+        <div class="industry-tile p-7">
+          <div class="icon-wrap mb-5">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3 class="font-oswald uppercase text-xl font-bold text-sc-black mb-2">Property Management</h3>
+          <p class="text-gray-600 leading-relaxed">Common areas, lobbies, hallways, and shared facilities maintained to high standards.</p>
+        </div>
+
+        <div class="industry-tile p-7">
+          <div class="icon-wrap mb-5">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          </div>
+          <h3 class="font-oswald uppercase text-xl font-bold text-sc-black mb-2">Retail Spaces</h3>
+          <p class="text-gray-600 leading-relaxed">Showrooms, storefronts, and customer-facing areas that always look their best.</p>
+        </div>
+
+        <div class="industry-tile p-7">
+          <div class="icon-wrap mb-5">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h20"/><path d="M21 3v11a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V3"/><path d="M8 21h8"/><path d="M12 18v3"/></svg>
+          </div>
+          <h3 class="font-oswald uppercase text-xl font-bold text-sc-black mb-2">Educational Facilities</h3>
+          <p class="text-gray-600 leading-relaxed">Schools, training centers, and learning environments cleaned with care for safety.</p>
+        </div>
+
+        <div class="industry-tile p-7">
+          <div class="icon-wrap mb-5">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20"/><path d="M5 20V8l7-5 7 5v12"/><path d="M9 20v-6h6v6"/></svg>
+          </div>
+          <h3 class="font-oswald uppercase text-xl font-bold text-sc-black mb-2">Industrial & Warehouse</h3>
+          <p class="text-gray-600 leading-relaxed">Larger facilities, break rooms, restrooms, and high-traffic operational spaces.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ===================== PAIN POINT QUOTE ===================== -->
-  <section class="bg-gray-50 py-16 lg:py-20">
+  <section class="bg-white py-16 lg:py-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-8 items-center">
         <div class="lg:col-span-7 flex gap-6">
@@ -281,18 +301,85 @@
           </p>
         </div>
         <div class="lg:col-span-5 lg:border-l-2 lg:border-gray-300 lg:pl-10">
-          <h3 class="font-display font-extrabold text-4xl lg:text-5xl text-sc-green green-underline">
-            WE FIX THAT.
+          <h3 class="display-lg text-5xl lg:text-6xl text-sc-green">
+            <span class="brush-underline">WE FIX THAT.</span>
           </h3>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- ===================== TESTIMONIALS (NEW SECTION 2) ===================== -->
+  <section class="section-py bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <p class="eyebrow mb-4">
+          <span class="accent-line"></span>WHAT CLIENTS SAY<span class="accent-line"></span>
+        </p>
+        <h2 class="display-lg text-sc-black text-4xl sm:text-5xl lg:text-6xl">
+          TRUSTED BY <span class="text-sc-green brush-underline">METRO DETROIT BUSINESSES</span>
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Testimonial 1 -->
+        <article class="testimonial">
+          <div class="mb-4 text-lg">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          </div>
+          <p class="text-gray-700 leading-relaxed mb-6">
+            We switched to SC Commercial Concepts after years of unreliable service from another company. The difference is night and day — checklists, real communication, and they never miss a clean.
+          </p>
+          <div class="flex items-center gap-4 pt-4 border-t border-gray-100">
+            <div class="w-12 h-12 rounded-full bg-sc-green text-white flex items-center justify-center font-bold text-lg flex-shrink-0">JM</div>
+            <div>
+              <p class="font-bold text-sc-black">James M.</p>
+              <p class="text-sm text-gray-500">Office Manager, Detroit</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Testimonial 2 -->
+        <article class="testimonial">
+          <div class="mb-4 text-lg">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          </div>
+          <p class="text-gray-700 leading-relaxed mb-6">
+            Kim and her team are incredibly professional. They handle our medical office with the level of care our patients deserve — sanitization standards we can actually trust.
+          </p>
+          <div class="flex items-center gap-4 pt-4 border-t border-gray-100">
+            <div class="w-12 h-12 rounded-full bg-sc-green text-white flex items-center justify-center font-bold text-lg flex-shrink-0">SP</div>
+            <div>
+              <p class="font-bold text-sc-black">Dr. Sarah P.</p>
+              <p class="text-sm text-gray-500">Medical Practice, Westland</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Testimonial 3 -->
+        <article class="testimonial">
+          <div class="mb-4 text-lg">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          </div>
+          <p class="text-gray-700 leading-relaxed mb-6">
+            Reliable. Consistent. That's what I've gotten from SC Commercial Concepts for the past three years. They work around our schedule and the building always looks great.
+          </p>
+          <div class="flex items-center gap-4 pt-4 border-t border-gray-100">
+            <div class="w-12 h-12 rounded-full bg-sc-green text-white flex items-center justify-center font-bold text-lg flex-shrink-0">RT</div>
+            <div>
+              <p class="font-bold text-sc-black">Robert T.</p>
+              <p class="text-sm text-gray-500">Property Manager, Metro Detroit</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- ===================== NEW CONTRACTS CTA ===================== -->
   <section class="relative bg-gray-100 overflow-hidden">
-    <div class="absolute inset-0 opacity-20">
-      <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=80" alt="" class="w-full h-full object-cover" loading="lazy" aria-hidden="true" />
+    <div class="absolute inset-0 opacity-25">
+      <img src="public/images/conference.png" alt="" class="w-full h-full object-cover" loading="lazy" aria-hidden="true" />
     </div>
     <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 text-center">
       <div class="flex justify-center mb-8">
@@ -300,9 +387,9 @@
           <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><polyline points="9 16 11 18 15 14"/></svg>
         </div>
       </div>
-      <p class="font-display font-extrabold text-2xl sm:text-3xl text-sc-black mb-2">NOW ACCEPTING</p>
-      <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-sc-green mb-6">
-        NEW COMMERCIAL CONTRACTS
+      <p class="display-lg text-3xl sm:text-4xl text-sc-black mb-2">NOW ACCEPTING</p>
+      <h2 class="display-lg text-sc-green text-4xl sm:text-5xl lg:text-6xl mb-6">
+        <span class="brush-underline">NEW COMMERCIAL CONTRACTS</span>
       </h2>
       <p class="text-lg text-gray-700 max-w-2xl mx-auto mb-10">
         Schedule your complimentary walkthrough within 48 hours and receive a customized cleaning plan tailored to your business.
@@ -318,18 +405,11 @@
   <footer class="bg-sc-black text-gray-300">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
       <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10">
-        <!-- Brand -->
         <div>
           <img src="public/images/logo.png" alt="SC Commercial Concepts Logo" class="h-14 w-auto mb-5 bg-white rounded p-2" />
-          <p class="text-sm leading-relaxed text-gray-400">
-            We deliver reliable, consistent, and professional cleaning services so you can focus on running your business.
-          </p>
-          <p class="text-xs mt-5 text-sc-green font-bold tracking-wider uppercase">
-            Reliable. Consistent. Accountable.
-          </p>
+          <p class="text-sm leading-relaxed text-gray-400">We deliver reliable, consistent, and professional cleaning services so you can focus on running your business.</p>
+          <p class="text-xs mt-5 text-sc-green font-bold tracking-wider uppercase">Reliable. Consistent. Accountable.</p>
         </div>
-
-        <!-- Quick Links -->
         <div>
           <h3 class="text-sc-green font-bold tracking-wider text-sm uppercase mb-5">Quick Links</h3>
           <ul class="space-y-3 text-sm">
@@ -340,8 +420,6 @@
             <li><a href="quote.html" class="hover:text-sc-green transition">Request a Quote</a></li>
           </ul>
         </div>
-
-        <!-- Services -->
         <div>
           <h3 class="text-sc-green font-bold tracking-wider text-sm uppercase mb-5">Services</h3>
           <ul class="space-y-3 text-sm">
@@ -354,8 +432,6 @@
             <li><a href="services.html#custom" class="hover:text-sc-green transition">Customized Cleaning Plans</a></li>
           </ul>
         </div>
-
-        <!-- Contact -->
         <div>
           <h3 class="text-sc-green font-bold tracking-wider text-sm uppercase mb-5">Contact Us</h3>
           <ul class="space-y-4 text-sm">

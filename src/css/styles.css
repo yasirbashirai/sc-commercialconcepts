@@ -1,4 +1,6 @@
-/* SC Commercial Concepts — Custom Styles */
+/* SC Commercial Concepts — Custom Styles
+ * Brand fonts: Anton (display, ultra-bold) + Oswald (display alt) + Inter (body)
+ */
 
 :root {
   --sc-green: #8DAD2A;
@@ -19,12 +21,25 @@ body {
   color: #1a1a1a;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
 }
 
+/* Display headings — Anton matches the brochure's heavy condensed sans */
 h1, h2, h3, h4, h5, h6,
 .font-display {
-  font-family: 'Montserrat', 'Inter', sans-serif;
-  letter-spacing: -0.01em;
+  font-family: 'Anton', 'Oswald', 'Montserrat', 'Inter', sans-serif;
+  letter-spacing: 0.005em;
+  font-weight: 400; /* Anton is single-weight; appears very heavy */
+}
+
+/* For longer heading copy where Anton looks too compressed, fall back to Oswald */
+.font-oswald {
+  font-family: 'Oswald', 'Inter', sans-serif;
+  font-weight: 700;
+}
+
+.font-body {
+  font-family: 'Inter', sans-serif;
 }
 
 /* Brand color utilities */
@@ -42,6 +57,7 @@ h1, h2, h3, h4, h5, h6,
   color: #fff;
   transition: all 0.25s ease;
   font-weight: 700;
+  letter-spacing: 0.04em;
 }
 .btn-primary:hover {
   background-color: var(--sc-green-dark);
@@ -53,6 +69,7 @@ h1, h2, h3, h4, h5, h6,
   color: #fff;
   transition: all 0.25s ease;
   font-weight: 700;
+  letter-spacing: 0.04em;
 }
 .btn-dark:hover {
   background-color: #000;
@@ -64,6 +81,7 @@ h1, h2, h3, h4, h5, h6,
   color: var(--sc-green);
   transition: all 0.25s ease;
   font-weight: 700;
+  letter-spacing: 0.04em;
 }
 .btn-outline:hover {
   background-color: var(--sc-green);
@@ -80,15 +98,31 @@ h1, h2, h3, h4, h5, h6,
   margin: 0 12px;
 }
 
-/* Hero overlay gradient */
-.hero-overlay {
-  background: linear-gradient(90deg, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.7) 50%, rgba(255,255,255,0) 100%);
+/* === Brushstroke green underline (matches brochure design) ===
+ * Two CSS-only variants used across the site.
+ * The .brush-underline uses a thick, slightly tilted SVG-like green stroke.
+ */
+.brush-underline {
+  position: relative;
+  display: inline-block;
+  z-index: 0;
 }
-.hero-overlay-dark {
-  background: linear-gradient(90deg, rgba(26,26,26,0.85) 0%, rgba(26,26,26,0.5) 60%, rgba(26,26,26,0.2) 100%);
+.brush-underline::after {
+  content: "";
+  position: absolute;
+  left: -2%;
+  right: -2%;
+  bottom: -0.05em;
+  height: 0.18em;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 16' preserveAspectRatio='none'><path d='M2 10 C 30 4, 60 14, 100 8 S 170 4, 198 10 L 198 14 C 170 8, 130 16, 100 12 S 30 8, 2 14 Z' fill='%238DAD2A'/></svg>");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  z-index: -1;
+  transform: skewX(-3deg);
+  pointer-events: none;
 }
 
-/* Underline accent on hero headline */
+/* Solid block underline alt (cleaner, used for small section eyebrows) */
 .green-underline {
   position: relative;
   display: inline-block;
@@ -97,11 +131,20 @@ h1, h2, h3, h4, h5, h6,
   content: "";
   position: absolute;
   left: 0;
-  bottom: -8px;
+  bottom: -10px;
   width: 100%;
-  height: 4px;
-  background-color: var(--sc-green);
-  border-radius: 2px;
+  height: 5px;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 8' preserveAspectRatio='none'><path d='M0 4 Q 50 0 100 4 T 200 4 L 200 8 Q 150 6 100 8 T 0 8 Z' fill='%238DAD2A'/></svg>");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+
+/* Hero overlay gradient */
+.hero-overlay {
+  background: linear-gradient(90deg, rgba(255,255,255,0.95) 0%, rgba(255,255,255,0.7) 50%, rgba(255,255,255,0) 100%);
+}
+.hero-overlay-dark {
+  background: linear-gradient(90deg, rgba(26,26,26,0.85) 0%, rgba(26,26,26,0.5) 60%, rgba(26,26,26,0.2) 100%);
 }
 
 /* Icon circles for feature sections */
@@ -154,6 +197,7 @@ h1, h2, h3, h4, h5, h6,
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: #fff;
+  font-family: 'Inter', sans-serif;
 }
 .trust-badge svg {
   width: 22px;
@@ -226,14 +270,117 @@ h1, h2, h3, h4, h5, h6,
 .fade-up-delay-2 { animation-delay: 0.3s; opacity: 0; }
 .fade-up-delay-3 { animation-delay: 0.45s; opacity: 0; }
 
-/* Section divider angles for hero (optional) */
-.angle-divider {
-  clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+/* Section padding helpers */
+.section-py { padding-top: 4rem; padding-bottom: 4rem; }
+@media (min-width: 768px) { .section-py { padding-top: 6rem; padding-bottom: 6rem; } }
+@media (min-width: 1024px) { .section-py { padding-top: 7rem; padding-bottom: 7rem; } }
+
+/* Hero refinements */
+.hero-headline {
+  font-family: 'Anton', 'Oswald', sans-serif;
+  font-weight: 400;
+  line-height: 0.96;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
 }
 
-/* Section padding helpers */
-.section-py { padding-top: 5rem; padding-bottom: 5rem; }
-@media (min-width: 768px) { .section-py { padding-top: 7rem; padding-bottom: 7rem; } }
+.display-xl {
+  font-family: 'Anton', 'Oswald', sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  line-height: 0.96;
+  letter-spacing: 0.01em;
+}
+
+.display-lg {
+  font-family: 'Anton', 'Oswald', sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  line-height: 1;
+  letter-spacing: 0.012em;
+}
+
+/* Eyebrow text */
+.eyebrow {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--sc-green);
+}
+
+/* Testimonial card */
+.testimonial {
+  background: #fff;
+  border-radius: 16px;
+  padding: 2.25rem;
+  box-shadow: 0 6px 24px -10px rgba(0,0,0,0.08);
+  border: 1px solid #eee;
+  position: relative;
+  transition: all 0.3s ease;
+}
+.testimonial:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px -15px rgba(0,0,0,0.18);
+  border-color: var(--sc-green);
+}
+.testimonial::before {
+  content: "\201C";
+  position: absolute;
+  top: -16px;
+  left: 24px;
+  font-family: Georgia, serif;
+  font-size: 5rem;
+  line-height: 1;
+  color: var(--sc-green);
+  background: #fff;
+  padding: 0 8px;
+}
+.star {
+  color: var(--sc-green);
+  font-size: 1.1rem;
+}
+
+/* Industry tile */
+.industry-tile {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  background: #fff;
+  border: 1.5px solid #e5e5e5;
+}
+.industry-tile:hover {
+  transform: translateY(-6px);
+  border-color: var(--sc-green);
+  box-shadow: 0 20px 40px -15px rgba(141, 173, 42, 0.4);
+}
+.industry-tile .icon-wrap {
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  background: rgba(141, 173, 42, 0.12);
+  color: var(--sc-green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+.industry-tile:hover .icon-wrap {
+  background: var(--sc-green);
+  color: #fff;
+  transform: rotate(-6deg) scale(1.05);
+}
+
+/* Responsive image safeguards */
+img { max-width: 100%; height: auto; }
+
+/* Responsive heading sizes */
+@media (max-width: 640px) {
+  .hero-headline { font-size: clamp(2rem, 9vw, 3.25rem) !important; }
+}
 
 /* Print-friendly */
 @media print {

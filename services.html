@@ -20,11 +20,11 @@
   <link rel="icon" type="image/png" href="public/images/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = { theme: { extend: { colors: { 'sc-green': '#8DAD2A','sc-green-dark':'#7a961f','sc-green-light':'#a3c33d','sc-black':'#1a1a1a','sc-dark':'#111111' }, fontFamily: { 'sans': ['Inter','sans-serif'], 'display': ['Montserrat','sans-serif'] } } } }
+    tailwind.config = { theme: { extend: { colors: { 'sc-green': '#8DAD2A','sc-green-dark':'#7a961f','sc-green-light':'#a3c33d','sc-black':'#1a1a1a','sc-dark':'#111111' }, fontFamily: { 'sans': ['Inter','sans-serif'], 'display': ['Anton','Oswald','sans-serif'], 'oswald': ['Oswald','sans-serif'] } } } }
   </script>
   <link rel="stylesheet" href="src/css/styles.css" />
 
@@ -91,14 +91,14 @@
   <!-- PAGE HERO -->
   <section class="relative bg-sc-black text-white overflow-hidden">
     <div class="absolute inset-0">
-      <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80" alt="" class="w-full h-full object-cover opacity-30" loading="eager" aria-hidden="true" />
+      <img src="public/images/conference.png" alt="" class="w-full h-full object-cover opacity-30" loading="eager" aria-hidden="true" />
     </div>
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 text-center">
       <p class="text-sc-green font-bold text-sm tracking-[0.2em] uppercase mb-4">
         <span class="accent-line"></span>WHAT WE DO<span class="accent-line"></span>
       </p>
-      <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl mb-6 leading-tight">
-        COMMERCIAL CLEANING SERVICES<br/><span class="text-sc-green">YOU CAN RELY ON</span>
+      <h1 class="display-xl text-4xl sm:text-5xl lg:text-7xl mb-6 leading-tight">
+        COMMERCIAL CLEANING SERVICES<br/><span class="text-sc-green brush-underline">YOU CAN RELY ON</span>
       </h1>
       <p class="text-lg lg:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed">
         We provide consistent, high-quality cleaning services designed specifically for commercial environments. Our goal is to maintain clean, safe, and professional spaces that reflect your business standards.
@@ -113,8 +113,8 @@
         <p class="text-sc-green font-bold text-sm tracking-[0.2em] uppercase mb-4">
           <span class="accent-line"></span>OUR SERVICES<span class="accent-line"></span>
         </p>
-        <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-sc-black">
-          Built For <span class="text-sc-green">Commercial Spaces</span>
+        <h2 class="display-lg text-4xl sm:text-5xl lg:text-6xl text-sc-black">
+          BUILT FOR <span class="text-sc-green brush-underline">COMMERCIAL SPACES</span>
         </h2>
       </div>
 
@@ -210,7 +210,7 @@
         <p class="text-sc-green font-bold text-sm tracking-[0.2em] uppercase mb-4">
           <span class="accent-line"></span>OUR PROCESS<span class="accent-line"></span>
         </p>
-        <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-sc-black">How We Get It Right — <span class="text-sc-green">Every Time</span></h2>
+        <h2 class="display-lg text-4xl sm:text-5xl lg:text-6xl text-sc-black">HOW WE GET IT RIGHT — <span class="text-sc-green brush-underline">EVERY TIME</span></h2>
       </div>
 
       <div class="grid md:grid-cols-4 gap-8">
@@ -238,11 +238,49 @@
     </div>
   </section>
 
+  <!-- SPACES WE MAINTAIN (Gallery) -->
+  <section class="section-py bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <p class="eyebrow mb-4">
+          <span class="accent-line"></span>SPACES WE MAINTAIN<span class="accent-line"></span>
+        </p>
+        <h2 class="display-lg text-4xl sm:text-5xl lg:text-6xl text-sc-black">
+          THE STANDARD WE <span class="text-sc-green brush-underline">DELIVER</span>
+        </h2>
+        <p class="mt-6 text-lg text-gray-600 max-w-2xl mx-auto">
+          From open-plan offices to executive boardrooms — every surface, every detail, every visit.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="relative rounded-xl overflow-hidden group h-72">
+          <img src="public/images/hero.png" alt="Open-plan office workspace" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" />
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-sc-black/90 to-transparent p-5">
+            <p class="font-oswald uppercase font-bold text-white tracking-wider">Open-Plan Offices</p>
+          </div>
+        </div>
+        <div class="relative rounded-xl overflow-hidden group h-72">
+          <img src="public/images/about.png" alt="Reception lobby and waiting area" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" />
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-sc-black/90 to-transparent p-5">
+            <p class="font-oswald uppercase font-bold text-white tracking-wider">Reception & Lobbies</p>
+          </div>
+        </div>
+        <div class="relative rounded-xl overflow-hidden group h-72">
+          <img src="public/images/conference.png" alt="Executive conference room" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" loading="lazy" />
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-sc-black/90 to-transparent p-5">
+            <p class="font-oswald uppercase font-bold text-white tracking-wider">Executive Boardrooms</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- CTA -->
   <section class="bg-sc-black text-white py-16 lg:py-20">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl mb-6">
-        Every Business Is Different. <span class="text-sc-green">So Is Every Plan.</span>
+      <h2 class="display-lg text-4xl sm:text-5xl lg:text-6xl mb-6">
+        EVERY BUSINESS IS DIFFERENT.<br/><span class="text-sc-green brush-underline">SO IS EVERY PLAN.</span>
       </h2>
       <p class="text-lg text-gray-300 max-w-2xl mx-auto mb-10">
         Tell us about your space and your standards. We'll build a cleaning plan around your business — not the other way around.

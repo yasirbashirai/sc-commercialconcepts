@@ -20,11 +20,11 @@
   <link rel="icon" type="image/png" href="public/images/logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = { theme: { extend: { colors: { 'sc-green': '#8DAD2A','sc-green-dark':'#7a961f','sc-green-light':'#a3c33d','sc-black':'#1a1a1a','sc-dark':'#111111' }, fontFamily: { 'sans': ['Inter','sans-serif'], 'display': ['Montserrat','sans-serif'] } } } }
+    tailwind.config = { theme: { extend: { colors: { 'sc-green': '#8DAD2A','sc-green-dark':'#7a961f','sc-green-light':'#a3c33d','sc-black':'#1a1a1a','sc-dark':'#111111' }, fontFamily: { 'sans': ['Inter','sans-serif'], 'display': ['Anton','Oswald','sans-serif'], 'oswald': ['Oswald','sans-serif'] } } } }
   </script>
   <link rel="stylesheet" href="src/css/styles.css" />
 </head>
@@ -63,15 +63,15 @@
   <!-- HERO -->
   <section class="relative bg-sc-black text-white overflow-hidden">
     <div class="absolute inset-0">
-      <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1600&q=80" alt="" class="w-full h-full object-cover opacity-25" loading="eager" aria-hidden="true" />
+      <img src="public/images/hero.png" alt="" class="w-full h-full object-cover opacity-25" loading="eager" aria-hidden="true" />
     </div>
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
       <div class="max-w-3xl">
         <div class="inline-block bg-sc-green text-white px-4 py-1 text-xs uppercase font-bold tracking-wider rounded mb-6">
           ★ Now Accepting New Commercial Contracts
         </div>
-        <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl mb-6 leading-tight">
-          REQUEST YOUR <span class="text-sc-green">FREE QUOTE</span>
+        <h1 class="display-xl text-5xl sm:text-6xl lg:text-7xl mb-6 leading-tight">
+          REQUEST YOUR <span class="text-sc-green brush-underline">FREE QUOTE</span>
         </h1>
         <p class="text-lg lg:text-xl text-gray-300 leading-relaxed mb-8">
           Schedule your complimentary walkthrough within 48 hours and receive a customized cleaning plan tailored to your business.
@@ -102,7 +102,7 @@
         <!-- BENEFITS SIDEBAR -->
         <aside class="lg:col-span-1">
           <div class="bg-sc-black text-white rounded-xl p-8 sticky top-28">
-            <h2 class="font-display font-extrabold text-2xl mb-2">What Happens Next?</h2>
+            <h2 class="display-lg text-3xl mb-2">WHAT HAPPENS NEXT?</h2>
             <p class="text-gray-400 text-sm mb-8">Three simple steps to a cleaner business.</p>
 
             <ol class="space-y-6">
@@ -145,7 +145,7 @@
 
         <!-- FORM -->
         <div class="lg:col-span-2 bg-white rounded-xl shadow-lg p-8 lg:p-10 border border-gray-100">
-          <h2 class="font-display font-extrabold text-3xl text-sc-black mb-2">Tell Us About Your Business</h2>
+          <h2 class="display-lg text-4xl text-sc-black mb-2">TELL US ABOUT YOUR BUSINESS</h2>
           <p class="text-gray-600 mb-8">Fields marked with <span class="text-sc-green font-bold">*</span> are required.</p>
 
           <form id="quote-form" class="space-y-6" novalidate>
@@ -310,8 +310,8 @@
   <section class="section-py bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-14">
-        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-sc-black">
-          Why Businesses <span class="text-sc-green">Choose Us</span>
+        <h2 class="display-lg text-4xl sm:text-5xl text-sc-black">
+          WHY BUSINESSES <span class="text-sc-green brush-underline">CHOOSE US</span>
         </h2>
       </div>
       <div class="grid md:grid-cols-3 gap-10">
