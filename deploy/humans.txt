@@ -1,0 +1,16 @@
+/* TEAM */
+  Owner: Kimberly Tremble
+  Contact: kimt [at] sc-commercialconcepts.com
+  Location: Westland, Michigan, USA
+
+/* SITE */
+  Last update: 2026/05/07
+  Standards: HTML5, CSS3, ES6
+  Components: Tailwind CSS, Anton + Oswald + Inter (Google Fonts)
+  Software: Custom static HTML
+
+/* THANKS */
+  All the businesses across Westland, Detroit, and Metro Michigan
+  who trust us with their facilities every day.
+
+  Reliable. Consistent. Accountable.

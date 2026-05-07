@@ -1,0 +1,31 @@
+# Netlify _headers file — applies HTTP headers to served files
+# https://docs.netlify.com/routing/headers/
+
+/*
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=()
+  X-XSS-Protection: 1; mode=block
+
+# Long cache for static assets
+/public/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/src/css/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/src/js/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Short cache for HTML
+/*.html
+  Cache-Control: public, max-age=3600, must-revalidate
+
+# Allow cross-origin font loading
+/*.woff2
+  Access-Control-Allow-Origin: *
+/*.woff
+  Access-Control-Allow-Origin: *
+/*.ttf
+  Access-Control-Allow-Origin: *

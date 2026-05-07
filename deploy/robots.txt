@@ -1,0 +1,18 @@
+# SC Commercial Concepts — robots.txt
+# https://www.robotstxt.org/
+
+User-agent: *
+Allow: /
+
+# Disallow admin / system paths (none currently, future-proofing)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /tmp/
+
+# Allow .well-known (security.txt, etc.)
+Allow: /.well-known/
+
+# Crawl delay (seconds) — be friendly to budget-shared hosting
+Crawl-delay: 1
+
+Sitemap: https://sc-commercialconcepts.com/sitemap.xml
