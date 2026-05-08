@@ -55,18 +55,18 @@
     "name": "SC Commercial Concepts",
     "image": "https://sc-commercialconcepts.com/public/images/logo.png",
     "url": "https://sc-commercialconcepts.com/",
-    "telephone": "+1-313-585-9717",
+    "telephone": "+1-866-536-0227",
     "email": "kimt@sc-commercialconcepts.com",
     "priceRange": "$$",
     "description": "Professional commercial cleaning and janitorial services across Westland, Detroit, and Metro Michigan since 2010.",
-    "address": { "@type":"PostalAddress","addressLocality":"Westland","addressRegion":"MI","addressCountry":"US" },
+    "address": { "@type":"PostalAddress","streetAddress":"2751 E Jefferson Ave","addressLocality":"Detroit","addressRegion":"MI","postalCode":"48207","addressCountry":"US" },
     "areaServed": [
       {"@type":"City","name":"Westland"},
       {"@type":"City","name":"Detroit"},
       {"@type":"AdministrativeArea","name":"Metro Detroit"},
       {"@type":"AdministrativeArea","name":"Southeast Michigan"}
     ],
-    "openingHoursSpecification": { "@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"18:00" },
+    "openingHoursSpecification": { "@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:00" },
     "founder": "Kimberly Tremble",
     "foundingDate": "2010"
   }
@@ -77,9 +77,9 @@
   <!-- ===================== HEADER ===================== -->
   <header class="bg-white shadow-sm sticky top-0 z-50">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-20 lg:h-24">
+      <div class="flex items-center justify-between h-24 lg:h-28">
         <a href="index.html" class="flex items-center" aria-label="SC Commercial Concepts Home">
-          <img src="public/images/logo.png" alt="SC Commercial Concepts Logo" class="h-12 lg:h-16 w-auto" />
+          <img src="public/images/logo.png" alt="SC Commercial Concepts Logo" class="site-logo" />
         </a>
         <nav class="hidden lg:flex items-center space-x-10" aria-label="Main navigation">
           <a href="index.html" class="text-sc-green font-bold tracking-wide border-b-2 border-sc-green pb-1">HOME</a>
@@ -104,38 +104,64 @@
     </div>
   </header>
 
-  <!-- ===================== HERO (full-bleed background + left gradient) ===================== -->
-  <section class="hero-bg-section">
-    <!-- Full-bleed background image -->
-    <img src="public/images/hero.png" alt="Modern commercial office space with city skyline view, professionally cleaned by SC Commercial Concepts" class="hero-image" loading="eager" fetchpriority="high" />
+  <!-- ===================== BOLD HERO (brochure-style) ===================== -->
+  <section class="hero-bold">
+    <!-- Background image (right side) -->
+    <div class="hero-bold-image">
+      <img src="public/images/hero.png" alt="Modern commercial office space with city skyline view, professionally cleaned by SC Commercial Concepts" loading="eager" fetchpriority="high" />
+    </div>
 
-    <!-- White gradient overlay (left → transparent right) -->
-    <div class="hero-gradient" aria-hidden="true"></div>
+    <!-- Diagonal dark overlay -->
+    <div class="hero-bold-overlay" aria-hidden="true"></div>
 
-    <!-- Content over the gradient -->
-    <div class="hero-content">
-      <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-12 py-16 lg:py-0">
-        <div class="max-w-2xl">
-          <h1 class="hero-headline text-sc-black text-3xl sm:text-4xl lg:text-5xl xl:text-[3.4rem] fade-up fade-up-delay-1">
-            TIRED OF<br/>
-            INCONSISTENT CLEANING<br/>
-            AND POOR COMMUNICATION?
-          </h1>
-          <h2 class="hero-headline mt-3 text-sc-green text-6xl sm:text-7xl lg:text-8xl xl:text-9xl leading-none fade-up fade-up-delay-2">
-            <span class="brush-underline">WE FIX BOTH.</span>
-          </h2>
-          <p class="mt-8 text-base sm:text-lg lg:text-xl text-gray-800 max-w-lg leading-relaxed fade-up fade-up-delay-3">
-            We provide reliable, structured commercial cleaning so your business stays clean, professional, and worry-free—every time.
-          </p>
-          <div class="mt-10 flex flex-col sm:flex-row gap-4 fade-up fade-up-delay-4">
-            <a href="quote.html" class="btn-primary inline-flex items-center justify-center gap-2 px-7 py-4 rounded-md text-sm sm:text-base">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-              SCHEDULE A WALKTHROUGH
-            </a>
-            <a href="quote.html" class="btn-dark inline-flex items-center justify-center gap-2 px-7 py-4 rounded-md text-sm sm:text-base">
-              REQUEST A QUOTE
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </a>
+    <!-- Diagonal green slash accent -->
+    <div class="hero-bold-slash" aria-hidden="true"></div>
+
+    <!-- Content -->
+    <div class="hero-bold-content">
+      <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-12">
+        <div class="grid lg:grid-cols-12 gap-8 items-center w-full">
+          <!-- Left: bold headline -->
+          <div class="lg:col-span-7">
+            <span class="hero-bold-eyebrow fade-up fade-up-delay-1">★ Now Accepting New Commercial Contracts</span>
+            <h1 class="hero-bold-h1 fade-up fade-up-delay-2">
+              <span class="tired-of">TIRED OF</span>
+              <span class="inconsistent">INCONSISTENT</span>
+              <span class="cleaning">CLEANING</span>
+              <span class="question">AND POOR COMMUNICATION?</span>
+            </h1>
+            <h2 class="hero-bold-h2 fade-up fade-up-delay-3">
+              WE <span class="fix brush-underline">FIX</span> BOTH.
+            </h2>
+            <p class="mt-7 text-base sm:text-lg lg:text-xl text-gray-300 max-w-xl leading-relaxed fade-up fade-up-delay-4">
+              Reliable, structured commercial cleaning so your business stays clean, professional, and worry-free—every time.
+            </p>
+            <div class="mt-9 flex flex-col sm:flex-row gap-4 fade-up fade-up-delay-4">
+              <a href="quote.html" class="btn-primary-xl inline-flex items-center justify-center gap-2 px-8 py-4 rounded-md">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                Schedule Walkthrough
+              </a>
+              <a href="quote.html" class="btn-outline-xl inline-flex items-center justify-center gap-2 px-8 py-4 rounded-md">
+                Request a Quote
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right: tagline box -->
+          <div class="lg:col-span-5 hidden lg:flex justify-end">
+            <div class="hero-tagline-box fade-up fade-up-delay-4">
+              <svg class="shield-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <polyline points="9 12 11 14 15 10"/>
+              </svg>
+              <div class="tag-text">
+                <strong>Reliable.</strong>
+                <strong>Accountable.</strong>
+                <strong>Professional.</strong>
+                Every Time.
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -367,10 +393,10 @@
             Reliable. Consistent. That's what I've gotten from SC Commercial Concepts for the past three years. They work around our schedule and the building always looks great.
           </p>
           <div class="flex items-center gap-4 pt-4 border-t border-gray-100">
-            <div class="w-12 h-12 rounded-full bg-sc-green text-white flex items-center justify-center font-bold text-lg flex-shrink-0">RT</div>
+            <div class="w-12 h-12 rounded-full bg-sc-green text-white flex items-center justify-center font-bold text-lg flex-shrink-0">DL</div>
             <div>
-              <p class="font-bold text-sc-black">Robert T.</p>
-              <p class="text-sm text-gray-500">Property Manager, Metro Detroit</p>
+              <p class="font-bold text-sc-black">Derek L.</p>
+              <p class="text-sm text-gray-500">Ypsilanti, MI</p>
             </div>
           </div>
         </article>
@@ -378,27 +404,28 @@
     </div>
   </section>
 
-  <!-- ===================== NEW CONTRACTS CTA ===================== -->
-  <section class="relative bg-gray-100 overflow-hidden">
-    <div class="absolute inset-0 opacity-25">
+  <!-- ===================== NEW CONTRACTS CTA (BOLD DARK) ===================== -->
+  <section class="relative bg-sc-black text-white overflow-hidden">
+    <div class="absolute inset-0 opacity-30">
       <img src="public/images/conference.png" alt="" class="w-full h-full object-cover" loading="lazy" aria-hidden="true" />
     </div>
-    <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 text-center">
+    <div class="absolute inset-0 bg-gradient-to-r from-sc-black via-sc-black/85 to-sc-black/40"></div>
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 text-center">
       <div class="flex justify-center mb-8">
-        <div class="icon-circle-outline">
-          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><polyline points="9 16 11 18 15 14"/></svg>
+        <div class="w-24 h-24 rounded-full bg-sc-green flex items-center justify-center shadow-2xl pulse-glow">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#0a0a0a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><polyline points="9 16 11 18 15 14"/></svg>
         </div>
       </div>
-      <p class="display-lg text-3xl sm:text-4xl text-sc-black mb-2">NOW ACCEPTING</p>
-      <h2 class="display-lg text-sc-green text-4xl sm:text-5xl lg:text-6xl mb-6">
+      <p class="display-lg text-3xl sm:text-4xl text-white mb-3 tracking-wider">NOW ACCEPTING</p>
+      <h2 class="display-lg text-sc-green text-5xl sm:text-6xl lg:text-7xl mb-6">
         <span class="brush-underline">NEW COMMERCIAL CONTRACTS</span>
       </h2>
-      <p class="text-lg text-gray-700 max-w-2xl mx-auto mb-10">
+      <p class="text-lg lg:text-xl text-gray-300 max-w-2xl mx-auto mb-10">
         Schedule your complimentary walkthrough within 48 hours and receive a customized cleaning plan tailored to your business.
       </p>
-      <a href="quote.html" class="btn-primary inline-flex items-center justify-center gap-2 px-8 py-4 rounded-md text-base">
+      <a href="quote.html" class="btn-primary-xl inline-flex items-center justify-center gap-2 px-10 py-5 rounded-md text-base">
         REQUEST A QUOTE
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
       </a>
     </div>
   </section>
@@ -439,7 +466,7 @@
           <ul class="space-y-4 text-sm">
             <li class="flex items-start gap-3">
               <svg class="w-5 h-5 text-sc-green flex-shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              <a href="tel:+13135859717" class="hover:text-sc-green transition">313-585-9717</a>
+              <a href="tel:+18665360227" class="hover:text-sc-green transition">866-536-0227</a>
             </li>
             <li class="flex items-start gap-3">
               <svg class="w-5 h-5 text-sc-green flex-shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
@@ -447,11 +474,11 @@
             </li>
             <li class="flex items-start gap-3">
               <svg class="w-5 h-5 text-sc-green flex-shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              <span>Westland, Michigan<br/>Serving Detroit & Southeast Michigan</span>
+              <span>2751 E Jefferson Ave<br/>Detroit, MI 48207<br/><span class="text-xs text-gray-400">Serving Westland, Detroit & Metro MI</span></span>
             </li>
             <li class="flex items-start gap-3">
               <svg class="w-5 h-5 text-sc-green flex-shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-              <span>Mon – Fri: 8:00 AM – 6:00 PM</span>
+              <span>Mon – Fri: 9:00 AM – 6:00 PM</span>
             </li>
           </ul>
         </div>
